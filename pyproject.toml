@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prompt-guard-mcp"
+version = "0.1.0"
+description = "Zero-dependency MCP AI plugin for Claude, ChatGPT, and Cursor that redacts secrets, estimates token usage, and sanitizes code context before prompting."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Rahul (rahul-6266)" }]
+keywords = ["mcp", "claude", "chatgpt", "ai-plugin", "security", "secrets", "tokens"]
+
+[project.scripts]
+prompt-guard-mcp = "prompt_guard_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
